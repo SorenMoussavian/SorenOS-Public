@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sorenmoussavian.github.io/SorenOS-Public/sitemap.xml
